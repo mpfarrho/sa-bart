@@ -1,0 +1,58 @@
+"section","quantity","value"
+"5.2","probability of negative average GDP growth over the first year, reduced form",0.26828
+"5.2","probability of negative average GDP growth over the first year, structural",0.11448
+"5.2","probability of negative average GDP growth over the first year, unconditional",0.05504
+"5.2","structural scenario: shock of the NFCI equation in 2018Q1, SD (median)",10.769159
+"5.2","response per index point, FEDFUNDS, quarter 1, reduced form (median)",0.61413059
+"5.2","response per index point, FEDFUNDS, quarter 4, reduced form (median)",0.49827821
+"5.2","response per index point, FEDFUNDS, quarter 8, reduced form (median)",0.47661234
+"5.2","response per index point, FEDFUNDS, quarter 1, structural (median)",0.084297566
+"5.2","response per index point, FEDFUNDS, quarter 4, structural (median)",0.03309464
+"5.2","response per index point, FEDFUNDS, quarter 8, structural (median)",0.031157401
+"5.2","response per index point, GDPC1, quarter 1, reduced form (median)",-0.083417934
+"5.2","response per index point, GDPC1, quarter 4, reduced form (median)",-0.45286854
+"5.2","response per index point, GDPC1, quarter 8, reduced form (median)",-0.60258641
+"5.2","response per index point, GDPC1, quarter 1, structural (median)",-0.00012701715
+"5.2","response per index point, GDPC1, quarter 4, structural (median)",-0.17077152
+"5.2","response per index point, GDPC1, quarter 8, structural (median)",-0.23891601
+"5.2","reduced form, +1 index points: medians outside the 68% interval at +3 (of 96)",0
+"5.2","reduced form, +6 index points: medians outside the 68% interval at +3 (of 96)",0
+"5.2","structural, +1 index points: medians outside the 68% interval at +3 (of 96)",0
+"5.2","structural, +6 index points: medians outside the 68% interval at +3 (of 96)",0
+"C.3","reduced form: share of the macroeconomic block in the squared length of the shocks",0.66324362
+"C.3","16 quarters with the highest NFCI: in 1978-1982",14
+"C.3","16 quarters with the highest NFCI: 2008Q4 and 2009Q1",2
+"C.3","correlation of quarterly changes, NFCI and federal funds rate, before 1985",0.53478767
+"C.3","correlation of quarterly changes, NFCI and federal funds rate, from 1985",-0.034138611
+"C.3","KL per restricted combination, the 24 added by house and equity prices (severely adverse)",4.0964765
+"5.3","KL, severely adverse over baseline, three variables",4.1424467
+"5.3","KL, severely adverse, five over three variables",2.2404822
+"5.3","first-year average GDP growth, severely adverse, three variables (median)",-6.0261992
+"5.3","share of paths with a negative federal funds rate, severely adverse, three variables",0.97536
+"5.3","first-year average GDP growth, severely adverse, five variables (median)",-7.5084581
+"5.3","share of paths with a negative federal funds rate, severely adverse, five variables",0.98176
+"5.3","first-year average GDP growth, severely adverse, published path",-4.2
+"5.3","mixture, five variables, weight 0% on severely adverse: 5% tail mean of first-year GDP growth (median)",1.5856121
+"5.3","mixture, five variables, weight 1% on severely adverse: 5% tail mean of first-year GDP growth (median)",-0.31346191
+"5.3","mixture, five variables, weight 5% on severely adverse: 5% tail mean of first-year GDP growth (median)",-7.5084581
+"5.3","mixture, five variables, weight 10% on severely adverse: 5% tail mean of first-year GDP growth (median)",-8.2150422
+"5.3","unconditional forecast: 5% tail mean of first-year average GDP growth (median)",0.0251327
+"5.3","mixture, five variables: weight that reproduces the unconditional 5% tail mean, percent (median)",0.80312521
+"5.3","macroeconomic shocks, root mean square: largest quarter of the sample outside 2020 (median)",2.160913
+"5.3","macroeconomic shocks, root mean square: 2026Q1, severely adverse, five variables (median)",3.3324676
+"5.3","financial shock, 2026Q2, severely adverse, five variables, SD (median)",2.1954361
+"5.3","financial shock, largest absolute median over the quarters, severely adverse, three variables, SD",0.27150446
+"5.4","forecast origins",196
+"5.4","EBP, +1 SD shock, impact, percentage points (median)",0.222191
+"5.4","federal funds rate, +1 SD shock, two years, percentage points (median)",-0.060770432
+"5.4","CPI, four years: median restricted over median structural response",0.36104449
+"5.4","S&P 500, two years, -6 SD shock: per-SD response against +1 SD, percent (median)",-18.061865
+"5.4","S&P 500, two years, -6 SD shock: 68% interval excludes zero",1
+"5.4","S&P 500, two years, -3 SD shock: per-SD response against +1 SD, percent (median)",-14.566863
+"5.4","S&P 500, two years, -3 SD shock: 68% interval excludes zero",1
+"5.4","S&P 500, two years, -2 SD shock: per-SD response against +1 SD, percent (median)",-11.709523
+"5.4","S&P 500, two years, -2 SD shock: 68% interval excludes zero",1
+"5.4","S&P 500, two years, -1 SD shock: per-SD response against +1 SD, percent (median)",-8.145178
+"5.4","S&P 500, two years, -1 SD shock: 68% interval excludes zero",1
+"5.4","S&P 500, two years, -0.5 SD shock: per-SD response against +1 SD, percent (median)",-6.0091469
+"5.4","S&P 500, two years, -0.5 SD shock: 68% interval excludes zero",1

@@ -1,0 +1,27 @@
+"code","series","tfm","transformation","source","block","scenarios","shocks"
+"GDPC1","Real GDP",1,"400 x log difference","FRED-QD","Macro",1,1
+"PCECC96","Real consumption",1,"400 x log difference","FRED-QD","Macro",1,0
+"PRFIx","Real residential investment",1,"400 x log difference","FRED-QD","Macro",1,0
+"GCEC1","Real government spending",1,"400 x log difference","FRED-QD","Macro",1,0
+"RDI","Real disposable income",0,"annualized growth","Fed","Macro",1,0
+"INDPRO","Industrial production",1,"400 x log difference","FRED-QD","Macro",1,0
+"CPIAUCSL","CPI",1,"400 x log difference","FRED-QD","Macro",1,1
+"CPILFESL","Core CPI",1,"400 x log difference","FRED-QD","Macro",1,0
+"PCECTPI","PCE price index",1,"400 x log difference","FRED-QD","Macro",1,0
+"PCEPILFE","Core PCE price index",1,"400 x log difference","FRED-QD","Macro",1,0
+"HPI","House price index",1,"400 x log difference","Fed","Macro",1,0
+"HOUST","Housing starts",1,"400 x log difference","FRED-QD","Macro",1,0
+"MR","Mortgage rate",0,"level","Fed","Fin. markets",1,0
+"PAYEMS","Payroll employment",1,"400 x log difference","FRED-QD","Macro",1,1
+"UNRATE","Unemployment rate",0,"level","Fed","Macro",1,0
+"FEDFUNDS","Federal funds rate",0,"level","FRED-QD","Policy",1,1
+"GS1","One-year Treasury yield",0,"level","FRED-QD","Fin. markets",1,0
+"GS10","Ten-year Treasury yield",0,"level","FRED-QD","Fin. markets",1,1
+"EBP","Excess bond premium",0,"level","Fed","Financial",1,1
+"NFCI","Financial conditions index",0,"level","Chicago Fed","Fin. markets",1,0
+"EXUSUKx","US dollars per pound",4,"100 x log","FRED-QD","Fin. markets",1,1
+"OILPRICEx","Real oil price (WTI)",2,"100 x log difference","FRED-MD","Macro",1,0
+"SP500","S&P 500",2,"100 x log difference","FRED-QD","Fin. markets",1,1
+"EARGDP","Real GDP, euro area",0,"annualized growth","Fed","Macro",0,1
+"UKRGDP","Real GDP, United Kingdom",0,"annualized growth","Fed","Macro",0,1
+"USDEUR","US dollars per euro",0,"100 x log","Fed","Fin. markets",0,1

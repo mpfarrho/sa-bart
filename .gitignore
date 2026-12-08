@@ -1,0 +1,14 @@
+# results of the drivers, caches and regenerated outputs
+/results_*/
+/cache/
+/logs/
+/outputs/figures/
+/outputs/tables/
+/outputs/numbers.txt
+
+# R and system files
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+.DS_Store
